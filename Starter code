@@ -1,5 +1,5 @@
 # CS3 Pair Assessment: Fare System
-# Authors: Alex Zyanna G. Pagaran
+# Authors: Khaelle Michsel D. Abrasaldo &  Alex Zyanna G. Pagaran
 # Section: Lithium
 
 from abc import ABC, abstractmethod
