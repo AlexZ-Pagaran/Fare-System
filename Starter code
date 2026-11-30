@@ -76,6 +76,6 @@ class Tricycle(Vehicle):
         return round(fare, 2)
 
     def describe(self):
-        return f"Tricycle {self.get_plate_number()} | Barangay: {self.get__barangay} | Seats: {self.get_capacity()}"
+        return f"Tricycle {self.get_plate_number()} | Barangay: {self.get__barangay()} | Seats: {self.get_capacity()}"
 
 # ===== Test code (Part 6 only) =====
